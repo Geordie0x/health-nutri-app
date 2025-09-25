@@ -1,36 +1,185 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# NutriTrack 🌱
 
-## Getting Started
+A premium health and nutrition tracking app that makes healthy eating effortless through AI-powered food logging, beautiful design, and personalized insights.
 
-First, run the development server:
+## 🎯 Core Features
 
+- **AI Food Recognition**: Snap photos of your meals for instant nutritional analysis
+- **Voice Logging**: Quick voice commands for effortless food entry
+- **Beautiful Design**: Clean, calming interface that you'll love using daily
+- **Personalized Insights**: Smart recommendations based on your goals and habits
+- **Holistic Health**: Track nutrition, water, weight, and more in one place
+
+## 🚀 Tech Stack
+
+- **Framework**: Next.js 15 with App Router
+- **Language**: TypeScript with strict mode
+- **Styling**: Tailwind CSS with custom design system
+- **UI Components**: Custom component library with Framer Motion
+- **PWA**: Progressive Web App capabilities with offline support
+- **Code Quality**: ESLint, Prettier, and comprehensive TypeScript config
+
+## 📱 Design System
+
+Our design system features:
+- Soft, calming color palette (greens, blues, warm neutrals)
+- Modern typography with Inter font family
+- 4px spacing system for perfect alignment
+- Smooth animations and micro-interactions
+- Full dark mode with OLED-friendly colors
+- Premium quality matching Stripe, Linear, and Notion
+
+## 🛠️ Getting Started
+
+### Prerequisites
+
+- Node.js 18+
+- npm, yarn, or pnpm
+
+### Installation
+
+1. Clone the repository:
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+git clone <repository-url>
+cd nutri-track
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+2. Install dependencies:
+```bash
+npm install
+```
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+3. Set up environment variables:
+```bash
+cp .env.example .env.local
+# Edit .env.local with your configuration
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+4. Start the development server:
+```bash
+npm run dev
+```
 
-## Learn More
+5. Open [http://localhost:3000](http://localhost:3000) in your browser.
 
-To learn more about Next.js, take a look at the following resources:
+## 📝 Available Scripts
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+- `npm run dev` - Start development server with Turbopack
+- `npm run build` - Build for production
+- `npm run start` - Start production server
+- `npm run lint` - Run ESLint
+- `npm run lint:fix` - Fix ESLint issues automatically
+- `npm run format` - Format code with Prettier
+- `npm run format:check` - Check if code is formatted
+- `npm run type-check` - Run TypeScript type checking
+- `npm run clean` - Clean build artifacts and cache
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 📁 Project Structure
 
-## Deploy on Vercel
+```
+src/
+├── app/                    # Next.js App Router pages
+├── components/
+│   └── ui/                 # Reusable UI components
+├── hooks/                  # Custom React hooks
+├── lib/                    # Utilities and configurations
+│   ├── design-system.ts    # Design tokens and theme
+│   ├── utils.ts            # Helper functions
+│   └── cn.ts               # className utility
+├── services/               # API integrations
+├── types/                  # TypeScript type definitions
+└── constants/              # App constants and config
+```
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+## 🎨 Design Tokens
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+The design system includes:
+- **Colors**: Primary (green), Secondary (blue), Neutral (warm grays)
+- **Typography**: Font sizes, weights, and line heights
+- **Spacing**: 4px base unit scaling system
+- **Animations**: Smooth transitions and micro-interactions
+- **Breakpoints**: Mobile-first responsive design
+
+## 🔧 Configuration
+
+### Environment Variables
+
+Create a `.env.local` file with:
+
+```env
+# App Configuration
+NEXT_PUBLIC_APP_NAME=NutriTrack
+NEXT_PUBLIC_APP_URL=http://localhost:3000
+
+# API Configuration
+NEXT_PUBLIC_API_URL=http://localhost:3000/api
+API_SECRET_KEY=your-secret-key
+
+# Database
+DATABASE_URL=your-database-url
+
+# Authentication
+NEXTAUTH_SECRET=your-nextauth-secret
+NEXTAUTH_URL=http://localhost:3000
+
+# External Services
+OPENAI_API_KEY=your-openai-key
+FOOD_API_KEY=your-food-database-key
+```
+
+## 🏗️ Development Guidelines
+
+### Code Quality
+
+- Use TypeScript strictly - no `any` types
+- Follow the established component patterns
+- Use the design system tokens consistently
+- Write meaningful commit messages
+- Add tests for new features
+
+### Component Development
+
+- Use the custom design system
+- Implement proper accessibility (WCAG 2.1 AA)
+- Add loading and error states
+- Support both light and dark themes
+- Ensure 44px minimum touch targets on mobile
+
+### Performance
+
+- Optimize images with Next.js Image component
+- Use dynamic imports for code splitting
+- Implement proper caching strategies
+- Monitor Core Web Vitals
+- Test on various devices and connections
+
+## 📱 PWA Features
+
+- Offline functionality
+- App-like experience
+- Push notifications
+- Background sync
+- Add to home screen
+
+## 🤝 Contributing
+
+1. Fork the repository
+2. Create your feature branch (`git checkout -b feature/amazing-feature`)
+3. Commit your changes (`git commit -m 'Add amazing feature'`)
+4. Push to the branch (`git push origin feature/amazing-feature`)
+5. Open a Pull Request
+
+## 📄 License
+
+This project is proprietary and confidential.
+
+## 🆘 Support
+
+For support and questions:
+- Create an issue in this repository
+- Contact the development team
+- Check the project wiki for documentation
+
+---
+
+Built with ❤️ using Next.js, TypeScript, and Tailwind CSS
